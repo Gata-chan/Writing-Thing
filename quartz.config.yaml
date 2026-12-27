@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Writing Thing
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: gatachan.github.io/my-writing-thing
+  baseUrl: gata-chan.github.io/Writing-Thing
   ignorePatterns:
     - private
     - templates
